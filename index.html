@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aussie Sky Tracker - firmware updates</title>
+<style>body{font:16px system-ui,sans-serif;max-width:34rem;margin:3rem auto;padding:0 1rem;color:#222}code{background:#eee;padding:2px 5px;border-radius:4px}</style></head>
+<body>
+<h1>Aussie Sky Tracker</h1>
+<p>Firmware updates for your Sky Tracker. Nothing to do here: on the device open <b>Settings &rarr; Updates</b>.</p>
+<p>Latest version: <b id="v">checking...</b></p>
+<script>fetch('manifest.json',{cache:'no-store'}).then(r=>r.json()).then(m=>{document.getElementById('v').textContent='v'+m.version}).catch(()=>{document.getElementById('v').textContent='unavailable'})</script>
+</body></html>
